@@ -12,4 +12,8 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  nitro: {
+    // Switch from Cloudflare (Lovable default) to Netlify for deployment
+    preset: "netlify",
+  },
 });
